@@ -70,15 +70,3 @@ window.addEventListener(
   },
   { passive: true },
 );
-
-window.addEventListener(
-  "wheel",
-  (event) => {
-    event.preventDefault();
-
-    const scroller = document.scrollingElement || document.documentElement;
-    scroller.scrollTop += event.deltaY;
-    scroller.scrollLeft += event.deltaX;
-  },
-  { passive: false },
-);
